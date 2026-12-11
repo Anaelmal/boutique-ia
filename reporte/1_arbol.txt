@@ -1,0 +1,18 @@
+proyecto/
+├── reporte/
+│   ├── 3_herramientas.md
+│   ├── 3_mcp.txt
+│   └── 3_validaciones.txt
+├── src/
+│   ├── main.py
+│   ├── mesa.py
+│   ├── motor.py
+│   ├── p1_alcance.py
+│   ├── p2_diseno.py
+│   ├── p3_herramientas.py
+│   ├── p4_casos.py
+│   └── p5_controles.py
+├── .gitignore
+├── README.md
+├── env_example
+└── requirements.txt

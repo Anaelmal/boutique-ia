@@ -1,0 +1,29 @@
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+*.db-shm
+*.db-wal

@@ -1,0 +1,30 @@
+DECISIÓN DE DISEÑO
+
+Framework: LangGraph
+
+Requisito no funcional:
+Controlar las acciones del agente, detener operaciones que requieren autorización humana y conservar el estado para poder recuperar la conversación.
+
+Alternativa considerada:
+LangChain create_agent, que ofrece una ejecución más directa, pero no proporciona en este diseño el mismo control explícito sobre las transiciones y pausas del grafo.
+
+Razón de la elección:
+LangGraph permite controlar el flujo entre el agente y las herramientas, aplicar una política por niveles, pausar mediante interrupt para solicitar aprobación humana y registrar las decisiones en una bitácora.
+
+Enrutamiento:
+Después del nodo agente, si el último mensaje contiene tool_calls se dirige al nodo herramientas; si no contiene llamadas, el flujo termina.
+
+Condición de paro:
+El agente termina cuando responde sin solicitar herramientas, cuando alcanza el límite de pasos o cuando una acción escalada es rechazada por la persona autorizada.
+
+
+ESTRATEGIA DE MEMORIA
+
+Memoria a corto plazo:
+La conversación reciente de cada hilo se conserva mediante un checkpointer SQLite asociado a un thread_id.
+
+Memoria a largo plazo:
+Las preferencias y datos estables autorizados explícitamente por la usuaria se guardan mediante un store SQLite por usuario.
+
+Comportamiento al reiniciar:
+La memoria puede recuperarse al reconstruir el agente si se conserva el archivo SQLite. Si se elimina la base de datos, se pierde la información almacenada.

@@ -1,0 +1,16 @@
+consultar_prenda | {"prenda_id": ""} | ✔ la herramienta la rechazó con un error claro
+consultar_prenda | {"prenda_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_prenda | {"prenda_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_prenda | {"prenda_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+consultar_prenda | {"prenda_id": "P-999"} | ✔ la herramienta la rechazó con un error claro
+registrar_prenda | {"nombre": "", "categoria": "Blusa", "color": "Rosa", "talla | ✔ la herramienta la rechazó con un error claro
+registrar_prenda | {"nombre": "Blusa", "categoria": "Blusa", "color": "Rosa", " | ✔ la herramienta la rechazó con un error claro
+guardar_propuesta | {"prenda_id": "P-999", "texto_promocional": "Texto promocion | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+decidir_propuesta | {"propuesta_id": "PR-999", "decision": "aprobar", "motivo":  | ✔ la herramienta la rechazó con un error claro
+analizar_prenda | {"prenda_id": ""} | ✔ la herramienta la rechazó con un error claro
+analizar_prenda | {"prenda_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+version_en_pypi | {"paquete": ""} | ✔ la herramienta la rechazó con un error claro
+version_en_pypi | {"paquete": "../../admin"} | ✔ la herramienta la rechazó con un error claro
+version_en_pypi | {"paquete": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_documentacion | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro

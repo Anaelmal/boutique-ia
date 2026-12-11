@@ -1,0 +1,2 @@
+experimento ANTES_sin_controles_adicionales en dataset Boutique IA - evaluación 4.4: ANTES_sin_controles_adicionales: 9/9 casos con score 1
+experimento DESPUES_con_controles_seccion5 en dataset Boutique IA - evaluación 4.4: DESPUES_con_controles_seccion5: 9/9 casos con score 1
